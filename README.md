@@ -4,6 +4,8 @@
 ![Rank](https://make.fun/badge/boost-x-daily-20261221-2000/kakashihcm/makefun-boost-x-20261222/rank.svg)
 ![Reward](https://make.fun/badge/boost-x-daily-20261221-2000/kakashihcm/makefun-boost-x-20261222/reward.svg)
 
+Entry for the [make.fun Boost X bounty](https://make.fun/bounty/boost-x-daily-20261221-2000).
+
 Entry for the make.fun Boost X daily bounty `boost-x-daily-20261221-2000`.
 
 Four quote posts were published from [@Loreen2074591](https://x.com/Loreen2074591),
